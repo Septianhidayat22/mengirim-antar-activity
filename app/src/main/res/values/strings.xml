@@ -1,0 +1,11 @@
+<resources>
+    <string name="app_name">MengirimAntarActivity</string>
+    <string-array name="spinnerAgama">
+        <item>Islam</item>
+        <item>Katolik</item>
+        <item>Protestan</item>
+        <item>Hindu</item>
+        <item>Budha</item>
+        <item>Lainnya</item>
+    </string-array>
+</resources>
